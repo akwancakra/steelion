@@ -80,7 +80,8 @@ steelion/
 ### Install
 
 ```powershell
-cd D:\Codingan\svelte\steelion
+git clone https://github.com/akwancakra/steelion.git
+cd steelion
 npm install
 ```
 
