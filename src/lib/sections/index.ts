@@ -1,0 +1,9 @@
+export { default as LandingNavbar } from './LandingNavbar.svelte';
+export { default as LandingHero } from './LandingHero.svelte';
+export { default as LandingStats } from './LandingStats.svelte';
+export { default as LandingFeatureCards } from './LandingFeatureCards.svelte';
+export { default as LandingServicesGrid } from './LandingServicesGrid.svelte';
+export { default as LandingExpertise } from './LandingExpertise.svelte';
+export { default as LandingGlobalReach } from './LandingGlobalReach.svelte';
+export { default as LandingTestimonials } from './LandingTestimonials.svelte';
+export { default as LandingFooterCta } from './LandingFooterCta.svelte';

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Steelion - Powering Global Industry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#F97316", // Orange accent from prompt
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0F172A",
+                        "surface-light": "#F3F4F6",
+                        "surface-dark": "#1E293B",
+                        "card-dark": "#111827",
+                    },
+                    fontFamily: {
+                        display: ["Manrope", "sans-serif"],
+                        body: ["Manrope", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem", // 16px as requested
+                        'xl': '1rem',
+                        '2xl': '1.5rem',
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        .rotate-text {
+            animation: rotation 15s infinite linear;
+        }
+        @keyframes rotation {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555; 
+        }
+    </style>
+</head>
+<body class="font-body bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 transition-colors duration-300">
+<nav class="absolute top-0 w-full z-50 px-6 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-icons text-white">architecture</span>
+<span class="text-xl font-bold text-white tracking-wide">Steelion</span>
+</div>
+<div class="hidden md:flex items-center gap-8 bg-white/10 backdrop-blur-md px-6 py-2.5 rounded-full border border-white/20">
+<a class="text-white text-sm hover:text-primary transition-colors" href="#">Spots</a>
+<a class="text-white text-sm hover:text-primary transition-colors" href="#">Our Mission</a>
+<a class="text-white text-sm hover:text-primary transition-colors" href="#">Contact</a>
+<a class="text-white text-sm hover:text-primary transition-colors" href="#">About us</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
+<span class="material-icons text-white text-sm">search</span>
+<span class="text-white text-sm ml-2">Search</span>
+</div>
+<button class="bg-white/10 backdrop-blur-md p-2 rounded-full border border-white/20">
+<span class="material-icons text-white">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<header class="relative w-full h-[90vh] min-h-[700px] flex items-center rounded-b-[3rem] overflow-hidden mx-auto max-w-[98%] mt-2">
+<div class="absolute inset-0 z-0">
+<img alt="Industrial worker inspecting machinery" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB_0i2Of7MdWRj-VNBQPe_23WuNiGbFRf0ezeJzyJFUJcx_n4ZLw0RLLnaunA51aCyDxCRTtHm31dwEdz2wWlkfZwH0zZmvqAB-3mPqMNMZB_vyfypgdf1VotGFvfE0AvXHYNVfDAV-eYiLCf5VuuPdz_hR9L_Do0cC7u-fcphpaIs2qgMXKOJHzo0eU8sGU9O1xreXLNT1UQ3xIKOpguVOSw42dRsEjtgXLTt-O4JBUmOKPe1y_Fa7InQSX3jFMYJhvcyhfOSNzst"/>
+<div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-end pb-20">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-full mb-6 border border-white/30">
+<span class="text-white text-xs font-semibold">Version 2.0 is here</span>
+<a class="text-white text-xs underline" href="#">Read more →</a>
+</div>
+<h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                    Powering Global <br/> Industry
+                </h1>
+<p class="text-gray-300 text-lg mb-8 max-w-lg">
+                    We combine decades of industrial expertise with cutting-edge technology to deliver advanced manufacturing and automation solutions.
+                </p>
+<div class="flex items-center bg-white rounded-full p-1 pl-6 max-w-md w-full shadow-lg">
+<input class="flex-grow bg-transparent border-none text-gray-800 placeholder-gray-500 focus:ring-0 text-sm font-semibold" placeholder="GET A FREE QUOTE" type="text"/>
+<button class="bg-primary hover:bg-primary/90 text-white rounded-full p-3 transition-colors">
+<span class="material-icons text-xl">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="hidden lg:flex flex-col items-end justify-end relative h-full">
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-2 rounded-2xl flex items-center gap-4 max-w-xs mb-8 absolute bottom-20 right-0">
+<div class="relative w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Factory machinery" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWoNdL19e0pgbW6MgwOA00ncm-tCxExF1PgPKx2jaEZduPFkboiAUd3ftD9WaBHrifuF-eWPmIN0IgqOeiQ29ZbU01tX8L9k2BVhqHDImfGM1cNrpyOAkFmsMuzur3b4UZ_SdKbL6RHa3TBVeAPG0Dq5hfjg2KyzT6NZDNcaqmrBIWJLUQNoVNHb8v9fT8U66yk6OpryA07DVLz2EA9K1AzryRKgqCUGgBfQ6kXc2Vnd8mnBgmb9wtC-_kd6f-D1aT5XfEIR7oFGjl"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/30">
+<span class="material-icons text-white text-sm">play_circle</span>
+</div>
+</div>
+<div>
+<span class="text-white font-bold block text-lg">/01<span class="text-white/60 text-sm font-normal">06</span></span>
+<p class="text-gray-300 text-xs mt-1">Explore our latest logistics solutions tailored to your business.</p>
+</div>
+</div>
+<div class="relative w-32 h-32 flex items-center justify-center cursor-pointer group bg-black rounded-full border border-white/20 translate-y-1/2">
+<svg class="absolute w-full h-full animate-[spin_10s_linear_infinite]" viewBox="0 0 100 100">
+<path d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" id="circlePath"></path>
+<text class="text-[10px] uppercase font-bold fill-white tracking-widest">
+<textPath href="#circlePath" startOffset="0%">
+                                Get In Touch • Get In Touch •
+                            </textPath>
+</text>
+</svg>
+<span class="material-icons text-white text-3xl group-hover:rotate-45 transition-transform duration-300">arrow_downward</span>
+</div>
+</div>
+</div>
+</header>
+<section class="max-w-7xl mx-auto px-6 py-16">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x dark:divide-gray-700 divide-gray-200">
+<div class="text-center px-4">
+<div class="text-4xl font-extrabold text-gray-900 dark:text-white mb-2">50+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">In 48 countries, we work global team to help clients</p>
+</div>
+<div class="text-center px-4">
+<div class="text-4xl font-extrabold text-gray-900 dark:text-white mb-2">2M</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">Active users around the world</p>
+</div>
+<div class="text-center px-4">
+<div class="text-4xl font-extrabold text-gray-900 dark:text-white mb-2">85%</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">We started with a rebellious mindset and set ourselves the challenge</p>
+</div>
+<div class="text-center px-4">
+<div class="text-4xl font-extrabold text-gray-900 dark:text-white mb-2">90%</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">Client retention rate year over year growth</p>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-6 py-12">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">What We Build, We Build with Purpose</h2>
+<p class="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">Full-service construction team handles every phase with precision.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-auto md:h-[500px]">
+<div class="group relative rounded-2xl overflow-hidden h-[400px] md:h-full cursor-pointer">
+<img alt="Consultation &amp; Planning" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2nnPApGLxWOTCQQas5fhc8xyqxxrteSozo1aXQSZovRCFoNeEt5GS_ZRfqh16f9KDuBRQb2CUDjpL2SZV13jmTKHrT960-J58BRYjVJUiyPmJexzlS15RYq0Kto2xods-VZquT5ODPMkDbLKCxfHe13sGTUfgXs3ZURp_qof39kGLc2dErVWPGMpxOqmxL8mUEcaiWjJFofD0v6lPh8uXvWQ5t1uM21-ASZ1s52Sj6G-ysJm7i3YrFzQijLDeuyEsQUwalcApl03d"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-white/20 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Energy-efficient</span>
+</div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="text-white text-xl font-bold mb-2">Consultation &amp; Planning</h3>
+<p class="text-gray-300 text-sm line-clamp-2">Understanding your goals and building a strategic roadmap for success.</p>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden h-[400px] md:h-full cursor-pointer">
+<img alt="Design &amp; Prototyping" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB1_WN1cMlZDe3n_vJ5rhmUpAnwYOc72T7ImWdWc4rGKrqwpDHkZjuLqOb3QLlbXL4gLPZz8Dsl7MZpN8_SS_gTmgD3cxnwYwKMtwfA1pLYSRAM-m8LKl_GBgA7TG91anW91fgAgpM9IDyLbVHFrnKbtMljeL7jQ1RHcP927CFSnLtI-RFpAczrtUnpWOtJ5SRe9_Pfxl7P01cxOxUmK5x8VttBA9TQ5h74tZzdaXeMYqHL7ymZtm77ZuHHBq-7eGmqDpFvvQtzVI5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-white/20 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Innovation</span>
+</div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="text-white text-xl font-bold mb-2">Design &amp; Prototyping</h3>
+<p class="text-gray-300 text-sm line-clamp-2">Creating accurate models before full production scale-up.</p>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden h-[400px] md:h-full cursor-pointer">
+<img alt="Manufacturing &amp; Testing" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA38fTLshef800i3NgDs9QFOy2Ndtl9Yyp_bLcn4nOlIkUX5wcMYVFklQF3rEdafgh1KXiJgeG7ry3JWtNEnGJ1VS6Eo7o5oGbzFUTatCB2Op2ZXDqs3-6u14WhoXKZVU_YJe4Xi7YhKaRoGrF0t2ZUbLnvOSJyqEJAYrU36wV51qeK697wOsL_13Z1HpGBTFZfkVWQ3FfnQdb04LR7_t7tuIPsm4KKOctPy9xaEHwOs3SIZzdYkmHqvUQgeoj4lWRKP69jWAnBhure"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="bg-white/20 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Sales support</span>
+</div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="text-white text-xl font-bold mb-2">Manufacturing &amp; Testing</h3>
+<p class="text-gray-300 text-sm line-clamp-2">Delivering high-quality output with strict quality checks.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-light dark:bg-card-dark py-20 rounded-[3rem] mx-4 my-8">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white">Comprehensive Electrical Services Need</h2>
+<p class="text-gray-500 dark:text-gray-400 mt-2">Our commitment to quality, safety, and customer satisfaction makes us the trusted.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl text-center hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">bolt</span>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Licensed &amp; Insured</h3>
+<p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed">We operate with full licensing and insurance for every job.</p>
+</div>
+<div class="bg-gray-900 p-8 rounded-2xl text-center shadow-xl transform md:-translate-y-4">
+<div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">diamond</span>
+</div>
+<h3 class="text-white text-lg font-bold mb-2">High-Quality Materials</h3>
+<p class="text-gray-400 text-xs leading-relaxed">We use only the best materials to ensure durability and safety.</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl text-center hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">request_quote</span>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Free Estimates</h3>
+<p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed">Get accurate cost assessments before we start any work.</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl text-center hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">speed</span>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Fast Turnaround</h3>
+<p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed">We respect your timeline and deliver results efficiently.</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl text-center hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">verified</span>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Industry-Warranty</h3>
+<p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed">We stand by our work with comprehensive warranties.</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl text-center hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 text-primary">
+<span class="material-icons">handshake</span>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Lasting Warranty</h3>
+<p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed">Building long-term relationships through trust and reliability.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-background-dark py-20 rounded-[3rem] mx-4 my-8 overflow-hidden relative">
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div>
+<span class="text-primary font-bold tracking-wider text-sm uppercase mb-4 block">Our Expertise</span>
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-12">Manufacturing Services Tailored for You</h2>
+<div class="space-y-6">
+<div class="border-t border-gray-700 pt-6">
+<div class="flex justify-between items-center cursor-pointer group">
+<div class="flex items-center gap-6">
+<span class="text-gray-500 font-mono text-sm">01</span>
+<h3 class="text-xl text-gray-400 group-hover:text-white transition-colors">Custom Manufacturing</h3>
+</div>
+<span class="material-icons text-gray-500 group-hover:text-primary transition-colors">add_circle_outline</span>
+</div>
+</div>
+<div class="border-t border-gray-700 pt-6">
+<div class="flex justify-between items-center cursor-pointer mb-6">
+<div class="flex items-center gap-6">
+<span class="text-primary font-mono text-sm">02</span>
+<h3 class="text-2xl text-white font-semibold">Industrial Automation</h3>
+</div>
+<span class="material-icons text-primary">remove_circle_outline</span>
+</div>
+<div class="pl-12">
+<div class="bg-card-dark p-6 rounded-2xl border border-gray-700 mb-6 flex gap-4">
+<div class="w-24 h-24 bg-gray-600 rounded-lg flex-shrink-0 overflow-hidden">
+<img alt="Automation" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSBJHvGf0kZTWqo8j2sSm7gCdq1VbTIQPQlch3pIojBr6xFiFI9VWdihxrXq-b0xaI88UvoI25k-kteutPtkmRFjU7o3ZxYtl8rO6HSzcjCM3tLOdINdwDux9ywEPA1stvpsAn-zMqsLqMjE4n2k5t2PCH_AH9QG0zpjQqpcpfAnxng5s38IMjWFem5pP9YEVFTortQMXP6DyrI09xsH9DZPQvoeGGPp7MKkeAkEW6NyH1Ub6QMp073ghrw6Ev9IOlYJivz2oxkmk8"/>
+</div>
+<div class="flex-1">
+<h4 class="text-white font-bold mb-2">The Vision of Future Automation</h4>
+<p class="text-gray-400 text-xs mb-3">Streamline your operations with our advanced robotics and control systems.</p>
+<a class="text-primary text-xs font-bold hover:underline" href="#">Learn More</a>
+</div>
+</div>
+<ul class="space-y-2 mb-6">
+<li class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Smart Control Systems
+                                    </li>
+<li class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Robotics Integration
+                                    </li>
+<li class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Predictive Maintenance
+                                    </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-700 pt-6">
+<div class="flex justify-between items-center cursor-pointer group">
+<div class="flex items-center gap-6">
+<span class="text-gray-500 font-mono text-sm">03</span>
+<h3 class="text-xl text-gray-400 group-hover:text-white transition-colors">Supply Chain Logistics</h3>
+</div>
+<span class="material-icons text-gray-500 group-hover:text-primary transition-colors">add_circle_outline</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative h-[600px] rounded-2xl overflow-hidden hidden lg:block">
+<img alt="Industrial warehouse" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK3WXCNNX1raBF5EGGRqau4p1rTWj-7TrJfrvlb_-APAYvJrkJGCp9cfYOYaT1d0LpK0pua_RyNI6ocWDOiuAnrPnL8tkhHKIjUF76d693cQBQZDfgAhECZCrQjDp0DPb8Jroqw1tWJ4z09VrmzafAY95_oK7ZIZnH9D6YDDI6IrU9TD188_0_xOEpOijI_HmQ-Dvx7B2pn7z3-WSMkMBW4qno7OlZZAoc7nGF7ncdA5XY45w_oQF-3uH4xslzCZiit_PhVBMHo0T1"/>
+<div class="absolute bottom-8 right-8 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-xl max-w-xs">
+<div class="flex items-center gap-3 mb-2">
+<span class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></span>
+<span class="text-white text-sm font-bold">System Operational</span>
+</div>
+<div class="w-full bg-gray-700 h-1 rounded-full overflow-hidden">
+<div class="bg-primary w-3/4 h-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-6 py-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<div class="w-10 h-10 rounded-full bg-surface-light dark:bg-surface-dark flex items-center justify-center mb-6">
+<span class="material-icons text-gray-400">public</span>
+</div>
+<h2 class="text-4xl font-bold text-gray-900 dark:text-white mb-6">Global Reach.<br/>Unmatched Reliability.</h2>
+<p class="text-gray-500 dark:text-gray-400 mb-8 leading-relaxed">
+                    Our extensive network ensures that your projects are supported no matter where they are located. We combine local expertise with global standards to deliver excellence.
+                </p>
+<div class="grid grid-cols-2 gap-6 mb-10">
+<div class="bg-surface-light dark:bg-card-dark p-6 rounded-xl">
+<span class="material-icons text-primary mb-3 text-2xl">language</span>
+<h4 class="text-gray-900 dark:text-white font-bold text-lg mb-1">Global Network</h4>
+<p class="text-gray-500 text-xs">Connected across 40+ countries.</p>
+</div>
+<div class="bg-surface-light dark:bg-card-dark p-6 rounded-xl">
+<span class="material-icons text-blue-500 mb-3 text-2xl">verified_user</span>
+<h4 class="text-gray-900 dark:text-white font-bold text-lg mb-1">Reliable Partners</h4>
+<p class="text-gray-500 text-xs">Vetted and trusted worldwide.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-semibold transition-colors shadow-lg shadow-primary/30">
+                        View Network
+                    </button>
+<button class="border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 px-8 py-3 rounded-full font-semibold transition-colors">
+                        Case Studies
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="bg-gray-200 dark:bg-gray-800 rounded-2xl h-[500px] w-full overflow-hidden">
+<img alt="Global logistics dashboard" class="w-full h-full object-cover grayscale opacity-80 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZWOmHcLoeYhNRJ4lv9bF4WwPhsGLREfZQumYrJvQBHDfMgLFNLZLy2YUMu2qFPAS8_P5A1PJKyaObGq-bdgsk_guARMukRLw2aIBJv58GVo5ncSUmOHP8FKaYMbUsIbANc3ME6c1VZJDBeLRIJMdwMNLFDSX_FR0KeqQHaIdFg-Tbc0W7Na4LyEwcgEDC6REMMuapQtLmCWoltrA0Bt5FqFD5JKbxi1CBPRml8BfxDXkLgTTtrL3LsavkCxEeWIpqYZNfXB8nlMu"/>
+</div>
+<div class="absolute -bottom-6 left-6 right-6 flex gap-4 overflow-x-auto pb-6 md:pb-0">
+<div class="bg-white dark:bg-surface-dark p-4 rounded-xl shadow-xl flex-1 min-w-[150px] border border-gray-100 dark:border-gray-700">
+<div class="h-2 w-8 bg-blue-500 rounded-full mb-2"></div>
+<div class="text-2xl font-bold text-gray-900 dark:text-white">45k</div>
+<div class="text-xs text-gray-500">Shipments</div>
+</div>
+<div class="bg-white dark:bg-surface-dark p-4 rounded-xl shadow-xl flex-1 min-w-[150px] border border-gray-100 dark:border-gray-700">
+<div class="h-2 w-8 bg-green-500 rounded-full mb-2"></div>
+<div class="text-2xl font-bold text-gray-900 dark:text-white">99%</div>
+<div class="text-xs text-gray-500">On Time</div>
+</div>
+<div class="bg-white dark:bg-surface-dark p-4 rounded-xl shadow-xl flex-1 min-w-[150px] border border-gray-100 dark:border-gray-700">
+<div class="h-2 w-8 bg-primary rounded-full mb-2"></div>
+<div class="text-2xl font-bold text-gray-900 dark:text-white">24/7</div>
+<div class="text-xs text-gray-500">Support</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-6 py-20 border-t border-gray-200 dark:border-gray-800">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white max-w-md">What Clients Say About Our Work</h2>
+<div class="flex items-center space-x-2 mt-4 md:mt-0">
+<button class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-600 flex items-center justify-center hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300 transition-colors">
+<span class="material-icons">arrow_back</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary/90 transition-colors shadow-lg shadow-primary/30">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex items-center">
+<div class="flex -space-x-4">
+<img alt="Client 1" class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF_3_gFPOZbBbVS1TWpV9kVb7C0ySYHBr_wcC9glLt12Q7OJ5NqMHmb4hEZVt1FXpU1obqU0aK0CTlfnDoizaPNQUIHg7mX9fyoeHwVW6aCmzq4tDJAmxUx-ZXByLbaKla6em-RLcMYDXqKG88VAVHNqVsII-16zwL7ZN3Nqv22aGAsoSCrsMsGJBA-KRQlmTDlH6yd38ibf2mKApAbvd7NXvMEv0cSeoARH695N1cqYxxJu8P2h9cSo5Q3VQtz-6LjxzAB0zTGDPL"/>
+<img alt="Client 2" class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQyVsLuAbnvpjHuS9le3sZWgs508JscPEI3TcOZ7JeTqT_vHB0m6c-oUDUrZplC9WA3Jz8C34IXIOIlayHcz6WZe0y1jUiopGZ5rfvJZXRWoWLcSc2VJYkF1pF8fqsIthGmeKfzbCDlr25cnTlWQuoYdjtz1ZFnkBlSqN4gOz8TOH_9SKFs_nqD2_Icvh0wNT2XABVjwN-c-1gIX7JEdN32o9hWXoOw3eE-eia_v0kwAQYiwx_VwGDWjn8Mzso5YSpLOIEd33XOMAj"/>
+<img alt="Client 3" class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD47qAHTU-N6_sALYjgBzsY_boWVYoYZrxnjPIrtYHbmJQQ7VYZOeCKmM455OtHt3IkXsX93EhivqeKMSN5qYdBUFmeK9xWUbIDDSzGhfW0sY3yY7AW4FgfAxgEqvmp7cFllbu8y7RYBlrBTe5gALUC49nZSO4GtCeYUYVpDhSABoG75ZQMF1u4dBwL-cQW07JiZ-ei_7KpyUvhzkAST63mi_4krDet_MMzke3XEvD2HgqyXmWgDAG3EksecvflwGHoekWTBtM8kdg-"/>
+<div class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 text-sm font-bold">+2k</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-6 -left-6 text-6xl text-gray-200 dark:text-gray-800 font-serif z-0">"</div>
+<div class="bg-white dark:bg-card-dark p-8 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700 relative z-10">
+<div class="flex text-yellow-400 mb-4 text-sm">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<p class="text-gray-700 dark:text-gray-300 text-lg mb-6 italic">
+                        "Steelion transformed our manufacturing process. Their attention to detail and innovative automation solutions increased our output by 40% in just six months."
+                    </p>
+<div class="flex items-center gap-4">
+<img alt="Reviewer" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgUju0Ax8KbLgUXBip_UegiUZ2dhIU0b5JM0HsZKvxY_FhzyFtfyhviuqaLniUtcBtJCW-SfbdUf5FrMlZnB7pxgvB2CTzd9auDPo0k5KpsiCD-KaZ1dqssMxF6FdtY_aLUxCvoQ-EA3pQZEhQSSokw1tYz8dHXYpA9qJxMoidHt1hscOiBuVq8gpTdp3UX2icMkE5b5y9oj-or4vh5S5SbRiEipwk5OMtOfZj6FBeLAbiCxQv7HeU-tgwZuIYgFXJbT_HYERF3VMi"/>
+<div>
+<h4 class="text-gray-900 dark:text-white font-bold text-sm">Michael Ross</h4>
+<p class="text-gray-500 text-xs">CTO, TechHeavy Industries</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-background-dark text-white rounded-t-[3rem] mt-20 pt-20 pb-10 px-6 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20">
+<div>
+<h2 class="text-5xl font-bold mb-8 leading-tight">Let's Build The Future Together</h2>
+<button class="bg-white text-black hover:bg-gray-200 px-8 py-3 rounded-full font-bold transition-colors inline-flex items-center gap-2">
+                        Start a Project <span class="material-icons text-sm">arrow_outward</span>
+</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+<div>
+<h4 class="text-gray-400 text-sm font-bold uppercase mb-4 tracking-wider">Navigation</h4>
+<ul class="space-y-3 text-sm text-gray-300">
+<li><a class="hover:text-primary transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Services</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Projects</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-gray-400 text-sm font-bold uppercase mb-4 tracking-wider">Contact</h4>
+<ul class="space-y-3 text-sm text-gray-300">
+<li>hello@steelion.com</li>
+<li>+1 (555) 123-4567</li>
+<li>123 Industrial Ave,<br/>Tech City, TC 90210</li>
+</ul>
+</div>
+<div>
+<h4 class="text-gray-400 text-sm font-bold uppercase mb-4 tracking-wider">Social</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-primary hover:border-primary transition-all" href="#">
+<i class="fab fa-linkedin-in"></i>
+</a>
+<a class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-primary hover:border-primary transition-all" href="#">
+<i class="fab fa-twitter"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="relative w-full h-32 md:h-48 overflow-hidden border-t border-gray-800 pt-8 flex items-end justify-between">
+<span class="text-[12vw] leading-none font-extrabold text-white tracking-tighter whitespace-nowrap opacity-100">
+                    Steelion
+                </span>
+<div class="mb-4 md:mb-8 text-xs text-gray-500 flex gap-6 whitespace-nowrap">
+<a class="hover:text-white" href="#">Privacy Policy</a>
+<a class="hover:text-white" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple dark mode toggle logic for demonstration (though the config handles the class based styling)
+        // In a real app, this would toggle the 'dark' class on the html element.
+        // For this static output, we assume the user's system preference or manual class addition.
+        // Check for dark mode preference
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+             document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
+
+
